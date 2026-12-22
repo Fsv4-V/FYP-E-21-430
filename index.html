@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Smart Wound pH Sensor · FYP Portfolio</title>
+  <title>EE405 · Smart Wound pH Sensor · FYP Portfolio</title>
   <meta name="description" content="Final Year Project portfolio for a smart diabetic wound monitoring patch using a flexible PANI pH sensor, temperature sensing, moisture sensing, BLE and low-cost embedded electronics." />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,7 +17,7 @@
   <nav id="navbar" class="navbar">
     <a class="brand" href="#overview" aria-label="Go to overview">
       <span class="brand-dot"></span>
-      <span>Wound pH Sensor · FYP</span>
+      <span>Wound pH Sensor · EE405</span>
     </a>
     <button id="hamburger" class="hamburger" aria-label="Open navigation">☰</button>
     <div class="nav-links">
@@ -32,6 +32,12 @@
       <a href="#contact" class="nav-contact">Contact</a>
     </div>
   </nav>
+  <div style="background:#f0fdfb;border-bottom:1px solid #c9e9e5">
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px">
+      <strong style="color:#0f766e">EE405 Portfolio · Semester 06</strong>
+      <a class="btn small" href="semester-07/">View EE406 Portfolio · Semester 07 →</a>
+    </div>
+  </div>
 
   <header class="hero" id="overview">
     <div class="hero-bg"></div>
@@ -111,29 +117,18 @@
     <section class="section" id="timeline-section">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker">Documentation Journey · Semesters 06 &amp; 07</span>
+          <span class="section-kicker">EE405 · Semester 06</span>
           <h2>Weekly Progress Timeline</h2>
           <p>Each week contains project decisions, evidence folders, research figures, and implementation progress.</p>
         </div>
-        <!-- SEMESTER 07 ADDITION START -->
-        <div class="s7-semester-nav" aria-label="Choose semester">
-          <a class="btn small ghost" href="#semester-06">Semester 06 · Previous work</a>
-          <a class="btn small" href="#semester-07">Semester 07 · Current work</a>
-        </div>
-        <div id="semester-07" class="s7-home">
-          <div class="section-head s7-section-head">
-            <span class="section-kicker">Semester 07 · Weeks 01–03</span>
-            <h2>Semester 07 Progress</h2>
-            <p>Continuing the development of our wearable wound-monitoring plaster, from sensor study and DAQ architecture to material improvement.</p>
+        <div id="semester-06" class="s7-home" aria-label="EE405 weekly progress">
+          <div class="week-highlight-panel" id="semester-07" aria-label="Continue to EE406 portfolio">
+            <span class="media-eyebrow">Separate portfolio · EE406</span>
+            <h3>Semester 07 continuation</h3>
+            <p>For the current semester's work, visit the dedicated EE406 portfolio.</p>
+            <div class="s7-actions" style="margin-top:16px"><a class="btn small" href="semester-07/">Open EE406 Portfolio →</a></div>
           </div>
-          <div class="grid cards-3"><article class="card s7-overview-card"><a class="s7-thumbnail" href="semester-07/week-01.html"><img src="semester-07/assets/week-01/temperature-sensor-comparison.webp" alt="Comparison of temperature sensing technologies and their characteristics." loading="lazy"></a><div class="tl-head"><span class="week-label">Week 01</span></div><h3>TMP117 Investigation &amp; Self-Directed Learning</h3><p>I focused on understanding temperature sensors before integrating our TMP117 into the plaster. I studied temperature sensing technologies, purchased two relevant Coursera courses and began planning the thermal path between the skin and the sensor.</p><div class="s7-meta">5 original images</div><a class="btn small" href="semester-07/week-01.html">Read full week breakdown →</a></article><article class="card s7-overview-card"><a class="s7-thumbnail" href="semester-07/week-02.html"><img src="semester-07/assets/week-02/handwritten-architecture.webp" alt="My handwritten sketch of the preliminary DAQ architecture." loading="lazy"></a><div class="tl-head"><span class="week-label">Week 02</span></div><h3>Low-Cost DAQ Architecture &amp; Preliminary Hardware</h3><p>We planned a compact reusable data acquisition module, selected locally available components within our budget, calculated the five-day power and storage requirements, and specified the 20-trace connection to the plaster before ordering components and starting assembly.</p><div class="s7-meta">7 original images · 2 engineering PDFs</div><a class="btn small" href="semester-07/week-02.html">Read full week breakdown →</a></article><article class="card s7-overview-card"><a class="s7-thumbnail" href="semester-07/week-03.html"><img src="semester-07/assets/week-03/haycarb-investigation.webp" alt="Investigation of Haycarb&#x27;s activated carbon solutions as part of our initial industrial engagement." loading="lazy"></a><div class="tl-head"><span class="week-label">Week 03</span></div><h3>Water-Resistant Carbon–PANI Ink Development</h3><p>We investigated two routes to improve our pH-sensing ink: first, changing the binder of our existing graphite–carbon formulation using shellac; second, changing the carbon filler from graphite to activated carbon, using a published screen-printable formulation and potential support from Haycarb R&amp;D.</p><div class="s7-meta">1 original image · 6 research figures · 2 research summaries</div><a class="btn small" href="semester-07/week-03.html">Read full week breakdown →</a></article></div>
         </div>
-        <div id="semester-06" class="s7-archive-heading">
-          <span class="section-kicker">Semester 06</span>
-          <h2>Previous Semester Progress</h2>
-          <p>Original weekly timeline and evidence.</p>
-        </div>
-        <!-- SEMESTER 07 ADDITION END -->
         <div id="phase-filters" class="phase-filters"></div>
         <div id="timeline" class="timeline"></div>
       </div>
